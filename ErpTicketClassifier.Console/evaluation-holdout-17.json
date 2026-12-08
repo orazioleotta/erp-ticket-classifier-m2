@@ -1,0 +1,37 @@
+[
+  {
+    "id": "T07",
+    "ticket": "È tutto un disastro, sistematelo. Non so indicare la schermata, quante persone sono coinvolte o se il lavoro è fermo.",
+    "category": "Other",
+    "priority": null,
+    "requiresHumanReview": true
+  },
+  {
+    "id": "T08",
+    "ticket": "Chiedo un nuovo filtro per commessa nel cruscotto degli acquisti. Il cruscotto funziona e la richiesta è per una release futura.",
+    "category": "FeatureRequest",
+    "priority": "Low",
+    "requiresHumanReview": false
+  },
+  {
+    "id": "T09",
+    "ticket": "Le registrazioni contabili sono corrette, ma il prospetto di riepilogo visualizza i saldi sbagliati. Possiamo controllarli a mano e proseguire.",
+    "category": "Reporting",
+    "priority": "Medium",
+    "requiresHumanReview": false
+  },
+  {
+    "id": "T10",
+    "ticket": "Una commerciale non riesce a salvare un nuovo ordine cliente. Gli altri commerciali inseriscono ordini normalmente e una collega può inserire il suo ordine. Il report delle vendite funziona.",
+    "category": "Sales",
+    "priority": "Medium",
+    "requiresHumanReview": false
+  },
+  {
+    "id": "T11",
+    "ticket": "Nessuno degli addetti che gestiscono gli acquisti può emettere ordini ai fornitori. Tutto il processo di approvvigionamento è fermo e non abbiamo un modo alternativo per emetterli.",
+    "category": "Purchasing",
+    "priority": "Critical",
+    "requiresHumanReview": true
+  }
+]

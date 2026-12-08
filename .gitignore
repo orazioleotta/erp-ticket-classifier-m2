@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.vs/
+.dotnet-local/
+*.user
+*.suo
+TestResults/
+.env
+.env.*
+appsettings.*.json
+m2-*.json

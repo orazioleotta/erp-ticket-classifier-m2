@@ -1,0 +1,44 @@
+[
+  {
+    "id": "T01",
+    "ticket": "Non riesco a emettere la fattura elettronica. L'invio allo SDI è bloccato e la fattura deve essere trasmessa entro oggi.",
+    "category": "Billing",
+    "priority": "High",
+    "requiresHumanReview": false
+  },
+  {
+    "id": "T02",
+    "ticket": "Un solo dipendente non riesce ad accedere al gestionale. Tutti gli altri lavorano normalmente. Il dipendente può svolgere altre attività e non ha scadenze urgenti.",
+    "category": "Access",
+    "priority": "Medium",
+    "requiresHumanReview": false
+  },
+  {
+    "id": "T03",
+    "ticket": "Tutto il magazzino è fermo: il gestionale non permette di registrare carichi né scarichi. Non esiste un workaround e nessun operatore riesce a continuare.",
+    "category": "Inventory",
+    "priority": "Critical",
+    "requiresHumanReview": true
+  },
+  {
+    "id": "T04",
+    "ticket": "Vorrei aggiungere una colonna con la regione del cliente al report delle vendite. Il report funziona e la richiesta non è urgente.",
+    "category": "FeatureRequest",
+    "priority": "Low",
+    "requiresHumanReview": false
+  },
+  {
+    "id": "T05",
+    "ticket": "Il report delle vendite mostra totali errati. Possiamo verificare i totali manualmente confrontandoli con i singoli ordini e continuare a lavorare.",
+    "category": "Reporting",
+    "priority": "Medium",
+    "requiresHumanReview": false
+  },
+  {
+    "id": "T06",
+    "ticket": "Non funziona niente",
+    "category": "Other",
+    "priority": null,
+    "requiresHumanReview": true
+  }
+]
