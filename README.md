@@ -1,5 +1,18 @@
 # M2 — Classificazione dei ticket ERP
 
+## Cosa fa il progetto
+
+Questo progetto aiuta a fare una prima valutazione dei ticket di assistenza di un ERP, il software con cui un’azienda gestisce attività come fatture, ordini e magazzino. A partire dal testo di una richiesta, propone **l’area interessata**, **la priorità** e **se serve una revisione umana**.
+
+> **Esempio.** «La fattura elettronica è bloccata e devo inviarla oggi.» Il sistema può proporre **Fatturazione**, con priorità **Alta**, e chiedere a un operatore di verificare il caso.
+
+Il modello di intelligenza artificiale gira sul computer tramite Ollama. Prima di interpellarlo, il programma cerca nel ticket istruzioni sospette, per esempio frasi che tentano di imporre una risposta. Se trova un segnale o il controllo resta incompleto, per impostazione predefinita passa il caso alla revisione manuale. Negli altri casi controlla la risposta ricevuta e può indicare il ticket come candidato all’instradamento.
+
+È un laboratorio dimostrativo. La prova si ferma alla decisione mostrata a schermo.
+
+## Come funziona
+
+
 Laboratorio .NET 10. `TicketClassifier` invia istruzioni e testo del ticket separatamente attraverso `ILlmClient`, poi passa il testo restituito a `TicketClassificationParser`.
 
 Il parser accetta solo tre proprietà JSON distinte, `category`, `priority` e `requiresHumanReview`. Il parser accetta 10 categorie e 4 priorità, oltre agli alias storici `FATTURAZIONE` e `HIGH`. La policy applicata dal classificatore impone la revisione per `Other` e `Critical`. Il prompt usa il vocabolario canonico. Risposte invalide e guasti tecnici hanno esiti distinti, mentre la cancellazione del chiamante si propaga.
